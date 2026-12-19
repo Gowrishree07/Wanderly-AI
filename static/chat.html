@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat — Wanderly</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body data-page="chat">
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-head">
+        <div class="auth-brand"><span class="logo-dot"></span> Wanderly</div>
+        <button class="btn" id="new-chat">＋ New chat</button>
+      </div>
+      <div class="convo-list" id="convo-list"></div>
+      <div class="side-foot">
+        <div class="user-email" id="user-email">…</div>
+        <div class="foot-row">
+          <button class="btn secondary" id="profile-btn">Profile</button>
+          <button class="btn secondary" data-theme-toggle>🌙 Dark</button>
+        </div>
+        <button class="btn secondary" id="logout-btn">Log out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <button class="icon-btn" id="menu-btn" aria-label="Open menu">☰</button>
+        <h2 id="chat-title">New chat</h2>
+      </div>
+      <div class="messages" id="messages"><div class="messages-inner" id="messages-inner"></div></div>
+      <div class="composer">
+        <form class="composer-inner" id="composer">
+          <textarea id="composer-input" rows="1" maxlength="4000" placeholder="Ask about any destination…"></textarea>
+          <button id="send-btn" type="submit">Send</button>
+        </form>
+        <div class="hint">Wanderly can make mistakes. Check prices, hours and visa rules with official sources.</div>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-back" id="profile-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="profile-heading">
+      <h3 id="profile-heading">Your profile</h3>
+      <div id="profile-info"></div>
+      <hr />
+      <h3>Change password</h3>
+      <div id="pw-msg" class="form-msg" hidden></div>
+      <form id="pw-form" novalidate>
+        <div class="field"><label for="cur-pw">Current password</label><input id="cur-pw" type="password" autocomplete="current-password" /></div>
+        <div class="field"><label for="new-pw">New password</label><input id="new-pw" type="password" autocomplete="new-password" placeholder="At least 6 characters" /></div>
+        <button class="btn" type="submit">Update password</button>
+      </form>
+      <br /><button class="btn secondary" id="profile-close">Close</button>
+    </div>
+  </div>
+
+  <script src="/js/theme.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/chat.js"></script>
+</body>
+</html>

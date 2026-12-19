@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+pymongo>=4.7,<5
+PyJWT>=2.8,<3
+bcrypt>=4.2,<5
+python-dotenv>=1.0
+Flask-Limiter>=3.7

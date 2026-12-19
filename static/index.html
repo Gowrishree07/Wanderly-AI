@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderly — AI Tourism Guide</title>
+  <script>
+    const token = localStorage.getItem('wanderly-token');
+    window.location.replace(token ? '/chat.html' : '/login.html');
+  </script>
+</head>
+<body></body>
+</html>
