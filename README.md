@@ -18,7 +18,8 @@ cp .env.example .env             # Windows: copy .env.example .env
 python app.py
 ```
 
-Open http://localhost:5000 → Register → chat.
+Open [http://localhost:5000](https://gowrishree07.github.io/Wanderly-AI/
+) → Register → chat.
 
 ## Configuration (`.env`)
 
